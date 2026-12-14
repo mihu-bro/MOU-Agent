@@ -1,0 +1,1 @@
+# Auto-discovered by PluginManager
